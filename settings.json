@@ -1,4 +1,15 @@
 {
+  "languages": {
+    "JavaScript": {
+      "tab_size": 2
+    },
+    "TypeScript": {
+      "tab_size": 2
+    },
+    "TSX": {
+      "tab_size": 2
+    }
+  },
   "buffer_font_family": "Cascadia Mono",
   "terminal": {
     "font_family": "Cascadia Mono"
@@ -8,7 +19,7 @@
   },
   "icon_theme": "Material Icon Theme",
   "cursor_animation": {
-    "enabled": true,
+    "enabled": true
   },
   "ui_font_size": 15.0,
   "buffer_font_size": 12.0,
@@ -16,5 +27,5 @@
     "mode": "system",
     "light": "One Light",
     "dark": "One Dark"
-  },
+  }
 }
