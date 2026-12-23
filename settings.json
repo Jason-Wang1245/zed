@@ -1,7 +1,7 @@
 {
-  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_family": "Cascadia Mono",
   "terminal": {
-    "font_family": "JetBrains Mono"
+    "font_family": "Cascadia Mono"
   },
   "edit_predictions": {
     "provider": "zed"
