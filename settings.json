@@ -1,31 +1,49 @@
 {
   "languages": {
     "JavaScript": {
-      "tab_size": 2
+      "tab_size": 2,
+      "language_servers": [
+        "typescript-ls",
+        "!vtsls",
+        "!typescript-language-server",
+        "...",
+      ],
     },
     "TypeScript": {
-      "tab_size": 2
+      "tab_size": 2,
+      "language_servers": [
+        "typescript-ls",
+        "!vtsls",
+        "!typescript-language-server",
+        "...",
+      ],
     },
     "TSX": {
-      "tab_size": 2
-    }
+      "tab_size": 2,
+      "language_servers": [
+        "typescript-ls",
+        "!vtsls",
+        "!typescript-language-server",
+        "...",
+      ],
+    },
   },
   "buffer_font_family": "Cascadia Mono",
   "terminal": {
-    "font_family": "Cascadia Mono"
+    "font_family": "Cascadia Mono",
   },
   "edit_predictions": {
-    "provider": "zed"
+    "provider": "zed",
   },
   "icon_theme": "Material Icon Theme",
   "cursor_animation": {
-    "enabled": true
+    "enabled": true,
   },
   "ui_font_size": 15.0,
   "buffer_font_size": 12.0,
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark"
-  }
+    "dark": "One Dark",
+  },
 }
